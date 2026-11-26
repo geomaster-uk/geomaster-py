@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geomaster"
+version = "0.0.1"
+description = "Python tools for geosteering and well data from GeoMaster: survey calculations, with LAS and more to come."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Greenstone Energy" }]
+requires-python = ">=3.9"
+keywords = ["geosteering", "well", "survey", "minimum curvature", "tvd", "las", "petroleum", "drilling", "geology"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://geomaster.uk"
+
+[tool.setuptools.packages.find]
+where = ["src"]
